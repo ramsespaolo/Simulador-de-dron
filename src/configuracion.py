@@ -1,0 +1,3 @@
+# configuracion.py
+TELEGRAM_TOKEN = "8000757257:AAH8x1WQQEpexs73fvEAp1O3GM8U2Z2FTmA"
+CHAT_ID = "@ProyectoFinalCGyV"

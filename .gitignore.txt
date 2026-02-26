@@ -1,0 +1,13 @@
+# Spyder y temporales
+lsp_paths/
+spyder.lock/
+*.sqlite
+history.py
+history_internal.py
+temp.py
+workingdir
+__pycache__/
+autosave/
+
+# Binarios
+*.exe
